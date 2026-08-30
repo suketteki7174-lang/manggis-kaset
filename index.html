@@ -1,0 +1,3509 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MANGGIS 419 COLECTION - Koleksi Kaset Pita</title>
+
+<meta name="theme-color" content="#14532d">
+
+<style>
+
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f3f4f6;
+    color:#1f2937;
+}
+
+/* ================= HEADER ================= */
+
+header{
+    background:linear-gradient(135deg,#14532d,#166534,#15803d);
+    color:white;
+    padding:18px 15px;
+    position:sticky;
+    top:0;
+    z-index:100;
+    box-shadow:0 2px 8px rgba(0,0,0,.2);
+}
+
+.header-inner{
+    max-width:1100px;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo{
+    width:48px;
+    height:48px;
+    background:white;
+    color:#14532d;
+    border-radius:12px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:25px;
+    flex-shrink:0;
+}
+
+.header-text h1{
+    font-size:23px;
+    margin-bottom:3px;
+}
+
+.header-text p{
+    font-size:13px;
+    opacity:.9;
+}
+
+/* ================= CONTAINER ================= */
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:20px 15px 100px;
+}
+
+.welcome{
+    margin-bottom:18px;
+}
+
+.welcome h2{
+    font-size:22px;
+    margin-bottom:5px;
+}
+
+.welcome p{
+    color:#6b7280;
+    font-size:14px;
+}
+
+/* ================= STAT ================= */
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:12px;
+    margin-bottom:20px;
+}
+
+.stat-card{
+    background:white;
+    border-radius:14px;
+    padding:18px;
+    box-shadow:0 2px 8px rgba(0,0,0,.07);
+}
+
+.stat-icon{
+    font-size:25px;
+    margin-bottom:8px;
+}
+
+.stat-title{
+    font-size:13px;
+    color:#6b7280;
+}
+
+.stat-value{
+    font-size:22px;
+    font-weight:bold;
+    margin-top:5px;
+    color:#14532d;
+}
+
+/* ================= BUTTON ================= */
+
+.btn{
+    border:none;
+    border-radius:10px;
+    padding:12px 16px;
+    font-size:14px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.btn-primary{
+    background:#15803d;
+    color:white;
+}
+
+.btn-primary:hover{
+    background:#166534;
+}
+
+.btn-secondary{
+    background:#e5e7eb;
+    color:#374151;
+}
+
+.btn-danger{
+    background:#dc2626;
+    color:white;
+}
+
+.btn-full{
+    width:100%;
+}
+
+.btn-small{
+    padding:9px 12px;
+    font-size:12px;
+}
+
+/* ================= SEARCH ================= */
+
+.search-box{
+    background:white;
+    padding:15px;
+    border-radius:14px;
+    margin-bottom:12px;
+    box-shadow:0 2px 8px rgba(0,0,0,.07);
+}
+
+.search-box input{
+    width:100%;
+    padding:13px 15px;
+    border:1px solid #d1d5db;
+    border-radius:10px;
+    font-size:15px;
+    outline:none;
+}
+
+.search-box input:focus{
+    border-color:#15803d;
+}
+
+/* ================= FILTER ================= */
+
+.filter-box{
+    background:white;
+    padding:15px;
+    border-radius:14px;
+    margin-bottom:20px;
+    box-shadow:0 2px 8px rgba(0,0,0,.07);
+}
+
+.filter-title{
+    font-size:14px;
+    font-weight:bold;
+    color:#14532d;
+    margin-bottom:10px;
+}
+
+.filters{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+}
+
+.filters select{
+    width:100%;
+    padding:11px;
+    border:1px solid #d1d5db;
+    border-radius:9px;
+    background:white;
+    font-size:13px;
+    outline:none;
+}
+
+.filters select:focus{
+    border-color:#15803d;
+}
+
+.filter-bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:12px;
+}
+
+.hasil-filter{
+    font-size:12px;
+    color:#6b7280;
+}
+
+/* ================= SECTION ================= */
+
+.section-title{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:12px;
+}
+
+.section-title h3{
+    font-size:18px;
+}
+
+/* ================= COLLECTION ================= */
+
+.collection-list{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:14px;
+}
+
+.cassette-card{
+    background:white;
+    border-radius:14px;
+    overflow:hidden;
+    box-shadow:0 2px 8px rgba(0,0,0,.07);
+    cursor:pointer;
+    transition:.2s;
+}
+
+.cassette-card:hover{
+    transform:translateY(-2px);
+}
+
+.cassette-photo{
+    height:180px;
+    background:#e5e7eb;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:50px;
+    color:#6b7280;
+    overflow:hidden;
+}
+
+.cassette-photo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.cassette-info{
+    padding:14px;
+}
+
+.cassette-title{
+    font-size:16px;
+    font-weight:bold;
+    margin-bottom:5px;
+}
+
+.cassette-artist{
+    color:#4b5563;
+    font-size:14px;
+    margin-bottom:8px;
+}
+
+.cassette-meta{
+    display:flex;
+    justify-content:space-between;
+    font-size:12px;
+    color:#6b7280;
+    gap:5px;
+    margin-top:8px;
+}
+
+.cassette-rak{
+    margin-top:8px;
+    display:inline-block;
+    background:#dcfce7;
+    color:#166534;
+    padding:5px 8px;
+    border-radius:6px;
+    font-size:11px;
+    font-weight:bold;
+}
+
+.cassette-kondisi{
+    margin-top:6px;
+    display:flex;
+    gap:5px;
+    flex-wrap:wrap;
+}
+
+.badge{
+    display:inline-block;
+    padding:4px 7px;
+    border-radius:5px;
+    font-size:10px;
+    font-weight:bold;
+    background:#f3f4f6;
+    color:#374151;
+}
+
+/* ================= EMPTY ================= */
+
+.empty{
+    background:white;
+    border-radius:14px;
+    padding:40px 20px;
+    text-align:center;
+    color:#6b7280;
+}
+
+.empty-icon{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+/* ================= MODAL ================= */
+
+.modal{
+    display:none;
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.55);
+    z-index:200;
+    padding:15px;
+    overflow-y:auto;
+}
+
+.modal.show{
+    display:flex;
+    align-items:flex-start;
+    justify-content:center;
+}
+
+.modal-content{
+    width:100%;
+    max-width:600px;
+    background:white;
+    border-radius:16px;
+    margin:20px auto;
+    overflow:hidden;
+}
+
+.modal-header{
+    background:#14532d;
+    color:white;
+    padding:16px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.modal-header h2{
+    font-size:19px;
+}
+
+.close{
+    background:none;
+    border:none;
+    color:white;
+    font-size:28px;
+    cursor:pointer;
+}
+
+/* ================= FORM ================= */
+
+.modal-body{
+    padding:18px;
+}
+
+.form-group{
+    margin-bottom:14px;
+}
+
+.form-group label{
+    display:block;
+    font-size:13px;
+    font-weight:bold;
+    margin-bottom:6px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #d1d5db;
+    border-radius:9px;
+    font-size:14px;
+    outline:none;
+}
+
+.form-group textarea{
+    min-height:90px;
+    resize:vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{
+    border-color:#15803d;
+}
+
+.form-row{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+}
+
+.form-section{
+    margin:20px 0 12px;
+    padding-bottom:7px;
+    border-bottom:2px solid #e5e7eb;
+    color:#14532d;
+    font-weight:bold;
+}
+
+/* ================= FOTO ================= */
+
+.photo-preview{
+    width:100%;
+    height:220px;
+    background:#f3f4f6;
+    border:2px dashed #d1d5db;
+    border-radius:12px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+    margin-bottom:10px;
+}
+
+.photo-preview img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+}
+
+.photo-preview span{
+    color:#6b7280;
+}
+
+.photo-info{
+    text-align:center;
+    font-size:12px;
+    color:#6b7280;
+    margin-bottom:10px;
+}
+
+.photo-buttons{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.photo-buttons label{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#15803d;
+    color:white;
+    padding:12px;
+    border-radius:9px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.photo-buttons label.gallery{
+    background:#374151;
+}
+
+.photo-buttons input{
+    display:none;
+}
+
+/* ================= DETAIL ================= */
+
+.detail-photo{
+    width:100%;
+    height:280px;
+    background:#f3f4f6;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:70px;
+    overflow:hidden;
+}
+
+.detail-photo img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+}
+
+.detail-body{
+    padding:18px;
+}
+
+.detail-title{
+    font-size:22px;
+    font-weight:bold;
+    margin-bottom:5px;
+}
+
+.detail-artist{
+    color:#6b7280;
+    margin-bottom:20px;
+}
+
+.detail-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.detail-table td{
+    padding:9px 0;
+    border-bottom:1px solid #eee;
+    font-size:14px;
+    vertical-align:top;
+}
+
+.detail-table td:first-child{
+    color:#6b7280;
+    width:45%;
+}
+
+.detail-actions{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+    margin-top:20px;
+}
+
+.detail-actions .btn-danger{
+    grid-column:span 2;
+}
+
+/* ================= SEMUA KOLEKSI ================= */
+
+.semua-koleksi{
+    margin-top:25px;
+}
+
+.semua-koleksi .btn{
+    width:100%;
+}
+
+/* ================= BOTTOM NAV ================= */
+
+.bottom-nav{
+    position:fixed;
+    bottom:0;
+    left:0;
+    right:0;
+    background:white;
+    border-top:1px solid #ddd;
+    display:flex;
+    justify-content:center;
+    z-index:150;
+    box-shadow:0 -2px 8px rgba(0,0,0,.08);
+}
+
+.bottom-inner{
+    width:100%;
+    max-width:600px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+}
+
+.nav-item{
+    border:none;
+    background:white;
+    padding:10px 5px;
+    cursor:pointer;
+    color:#6b7280;
+    font-size:11px;
+}
+
+.nav-item span{
+    display:block;
+    font-size:22px;
+    margin-bottom:3px;
+}
+
+.nav-item.active{
+    color:#15803d;
+    font-weight:bold;
+}
+
+/* ================= TOAST ================= */
+
+.toast{
+    position:fixed;
+    left:50%;
+    bottom:80px;
+    transform:translateX(-50%);
+    background:#166534;
+    color:white;
+    padding:13px 18px;
+    border-radius:10px;
+    z-index:500;
+    display:none;
+    box-shadow:0 4px 15px rgba(0,0,0,.2);
+    font-size:14px;
+    text-align:center;
+    max-width:90%;
+}
+
+.toast.show{
+    display:block;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:700px){
+
+    .header-text h1{
+        font-size:19px;
+    }
+
+    .stats{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .stats .stat-card:last-child{
+        grid-column:span 2;
+    }
+
+    .filters{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .collection-list{
+        grid-template-columns:1fr 1fr;
+        gap:10px;
+    }
+
+    .cassette-photo{
+        height:145px;
+    }
+
+    .cassette-info{
+        padding:11px;
+    }
+
+    .cassette-title{
+        font-size:14px;
+    }
+
+    .cassette-artist{
+        font-size:12px;
+    }
+
+    .form-row{
+        grid-template-columns:1fr;
+        gap:0;
+    }
+}
+
+@media(max-width:380px){
+
+    .collection-list{
+        grid-template-columns:1fr;
+    }
+
+    .cassette-photo{
+        height:200px;
+    }
+
+    .filters{
+        grid-template-columns:1fr;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="header-inner">
+
+<div class="logo">📼</div>
+
+<div class="header-text">
+
+<h1>MANGGIS 419 COLECTION</h1>
+
+<p>Katalog Koleksi Kaset Pita</p>
+
+</div>
+
+</div>
+
+</header>
+
+<main class="container">
+
+<div class="welcome">
+
+<h2>Selamat Datang 👋</h2>
+
+<p>Kelola dan temukan koleksi kaset pita Anda dengan mudah.</p>
+
+</div>
+
+<!-- ================= STATISTIK ================= -->
+
+<div class="stats">
+
+<div class="stat-card">
+
+<div class="stat-icon">📼</div>
+
+<div class="stat-title">
+Total Koleksi
+</div>
+
+<div class="stat-value" id="totalKoleksi">
+0 Kaset
+</div>
+
+</div>
+
+<div class="stat-card">
+
+<div class="stat-icon">💰</div>
+
+<div class="stat-title">
+Aset
+</div>
+
+<div class="stat-value" id="totalHarga">
+Rp0
+</div>
+
+</div>
+
+<div class="stat-card">
+
+<div class="stat-icon">📅</div>
+
+<div class="stat-title">
+Koleksi Tahun Ini
+</div>
+
+<div class="stat-value" id="koleksiTahun">
+0
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= SEARCH ================= -->
+
+<div class="search-box">
+
+<input
+type="search"
+id="searchInput"
+placeholder="🔎 Cari album, penyanyi, kategori musik, tahun, label, rak..."
+autocomplete="off"
+>
+
+</div>
+
+<!-- ================= FILTER ================= -->
+
+<div class="filter-box">
+
+<div class="filter-title">
+🔽 Filter Koleksi
+</div>
+
+<div class="filters">
+
+<!-- PENYANYI -->
+
+<select id="filterPenyanyi">
+
+<option value="">
+Semua Penyanyi / Grup
+</option>
+
+</select>
+
+<!-- KATEGORI MUSIK -->
+
+<select id="filterKategori">
+
+<option value="">
+Semua Kategori Musik
+</option>
+
+</select>
+
+<!-- GENRE -->
+
+<select id="filterGenre">
+
+<option value="">
+Semua Genre
+</option>
+
+</select>
+
+<!-- TAHUN -->
+
+<select id="filterTahun">
+
+<option value="">
+Semua Tahun
+</option>
+
+</select>
+
+<!-- LABEL -->
+
+<select id="filterLabel">
+
+<option value="">
+Semua Label
+</option>
+
+</select>
+
+<!-- RAK -->
+
+<select id="filterRak">
+
+<option value="">
+Semua Rak
+</option>
+
+</select>
+
+<!-- KONDISI KASET -->
+
+<select id="filterKondisiKaset">
+
+<option value="">
+Semua Kondisi Kaset
+</option>
+
+</select>
+
+<!-- KONDISI COVER -->
+
+<select id="filterKondisiCover">
+
+<option value="">
+Semua Kondisi Cover
+</option>
+
+</select>
+
+</div>
+
+<div class="filter-bottom">
+
+<div class="hasil-filter" id="hasilFilter">
+Menampilkan 0 koleksi
+</div>
+
+<button
+class="btn btn-secondary btn-small"
+id="btnResetFilter"
+type="button"
+>
+↻ Reset Filter
+</button>
+
+</div>
+
+</div>
+
+<!-- ================= TERBARU ================= -->
+
+<div class="section-title">
+
+<h3 id="judulKoleksi">
+Koleksi Terbaru
+</h3>
+
+<button
+class="btn btn-primary"
+id="btnTambah"
+type="button"
+>
+＋ Tambah
+</button>
+
+</div>
+
+<div
+class="collection-list"
+id="collectionList"
+></div>
+
+<div class="semua-koleksi">
+
+<button
+class="btn btn-secondary"
+id="btnSemuaKoleksi"
+type="button"
+>
+📚 Lihat Semua Koleksi
+</button>
+
+</div>
+
+</main>
+
+<!-- =====================================================
+     MODAL TAMBAH / EDIT
+===================================================== -->
+
+<div class="modal" id="modalTambah">
+
+<div class="modal-content">
+
+<div class="modal-header">
+
+<h2 id="judulModal">
+Tambah Koleksi Kaset
+</h2>
+
+<button
+class="close"
+id="btnCloseTambah"
+type="button"
+>
+×
+</button>
+
+</div>
+
+<div class="modal-body">
+
+<form id="formKaset">
+
+<div class="form-section">
+📷 FOTO KASET
+</div>
+
+<div
+class="photo-preview"
+id="previewFoto"
+>
+<span>📷 Belum ada foto</span>
+</div>
+
+<div class="photo-info">
+Foto otomatis diperkecil agar penyimpanan tidak cepat penuh.
+</div>
+
+<div class="photo-buttons">
+
+<label>
+
+📷 Foto Kamera
+
+<input
+type="file"
+id="fotoKamera"
+accept="image/*"
+capture="environment"
+>
+
+</label>
+
+<label class="gallery">
+
+🖼️ Galeri
+
+<input
+type="file"
+id="fotoGaleri"
+accept="image/*"
+>
+
+</label>
+
+</div>
+
+<div class="form-section">
+📀 INFORMASI ALBUM
+</div>
+
+<div class="form-group">
+
+<label>
+Judul Album *
+</label>
+
+<input
+type="text"
+id="judulAlbum"
+placeholder="Contoh: Badai Pasti Berlalu"
+required
+>
+
+</div>
+
+<div class="form-group">
+
+<label>
+Penyanyi / Grup *
+</label>
+
+<input
+type="text"
+id="penyanyi"
+placeholder="Contoh: Chrisye"
+required
+>
+
+</div>
+
+<!-- ================= KATEGORI MUSIK ================= -->
+
+<div class="form-group">
+
+<label>
+Kategori Musik
+</label>
+
+<select id="kategori">
+
+<option value="">
+Pilih Kategori Musik
+</option>
+
+<option>Indonesia</option>
+<option>Barat</option>
+<option>Lainnya</option>
+
+</select>
+
+</div>
+
+<div class="form-row">
+
+<div class="form-group">
+
+<label>
+Tahun Rilis
+</label>
+
+<input
+type="number"
+id="tahunRilis"
+placeholder="1977"
+min="1900"
+max="2100"
+>
+
+</div>
+
+<div class="form-group">
+
+<label>
+Genre
+</label>
+
+<select id="genre">
+
+<option value="">
+Pilih Genre
+</option>
+
+<option>Pop</option>
+<option>Rock</option>
+<option>Slow Rock</option>
+<option>Reggae</option>
+<option>Bossa</option>
+<option>Dangdut</option>
+<option>Campursari</option>
+<option>Islami</option>
+<option>Jazz</option>
+<option>Country</option>
+<option>Disco</option>
+<option>Keroncong</option>
+<option>Daerah</option>
+<option>Instrumen</option>
+<option>Anak</option>
+<option>Motivasi</option>
+<option>Lainnya</option>
+
+</select>
+
+</div>
+
+</div>
+
+<div class="form-row">
+
+<div class="form-group">
+
+<label>
+Label / Produksi
+</label>
+
+<input
+type="text"
+id="label"
+placeholder="Contoh: Musica"
+>
+
+</div>
+
+<div class="form-group">
+
+<label>
+Nomor Katalog
+</label>
+
+<input
+type="text"
+id="nomorKatalog"
+placeholder="Contoh: MSC-001"
+>
+
+</div>
+
+</div>
+
+<div class="form-section">
+💰 INFORMASI PEMBELIAN
+</div>
+
+<div class="form-row">
+
+<div class="form-group">
+
+<label>
+Tahun Saya Dapat
+</label>
+
+<input
+type="number"
+id="tahunDapat"
+min="1900"
+max="2100"
+>
+
+</div>
+
+<div class="form-group">
+
+<label>
+Harga Beli
+</label>
+
+<input
+type="number"
+id="hargaBeli"
+placeholder="75000"
+min="0"
+>
+
+</div>
+
+</div>
+
+<div class="form-group">
+
+<label>
+Dapat Dari
+</label>
+
+<select id="sumberDapat">
+
+<option value="">
+Pilih Sumber
+</option>
+
+<option>Toko Kaset</option>
+<option>Pasar Loak</option>
+<option>Marketplace</option>
+<option>Teman</option>
+<option>Pemberian</option>
+<option>Penjual Koleksi</option>
+<option>Online</option>
+<option>Lainnya</option>
+
+</select>
+
+</div>
+
+<div class="form-section">
+⭐ KONDISI
+</div>
+
+<div class="form-row">
+
+<div class="form-group">
+
+<label>
+Kondisi Kaset
+</label>
+
+<select id="kondisiKaset">
+
+<option>Mint</option>
+<option>Sangat Baik</option>
+<option selected>Baik</option>
+<option>Cukup</option>
+<option>Rusak</option>
+<option>ada coretan</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+
+<label>
+Kondisi Cover
+</label>
+
+<select id="kondisiCover">
+
+<option>Mint</option>
+<option>Sangat Baik</option>
+<option selected>Baik</option>
+<option>Cukup</option>
+<option>Rusak</option>
+<option>ada coretan</option>
+<option>Tanpa cover</option>
+
+</select>
+
+</div>
+
+</div>
+
+<div class="form-section">
+📍 PENYIMPANAN
+</div>
+
+<div class="form-group">
+
+<label>
+Lokasi Kaset
+</label>
+
+<select id="lokasi">
+
+<option value="">
+Pilih Rak
+</option>
+
+<option>Rak 1</option>
+<option>Rak 2</option>
+<option>Rak 3</option>
+<option>Rak 4</option>
+<option>Rak 5</option>
+<option>Rak 6</option>
+<option>Rak 7</option>
+<option>Rak 8</option>
+<option>Rak 9</option>
+<option>Rak 10</option>
+<option>Rak 11</option>
+<option>Rak 12</option>
+<option>Rak 13</option>
+<option>Rak 14</option>
+<option>Rak 15</option>
+
+</select>
+
+</div>
+
+<div class="form-section">
+📝 CATATAN
+</div>
+
+<div class="form-group">
+
+<textarea
+id="catatan"
+placeholder="Tuliskan catatan tentang kaset ini..."
+></textarea>
+
+</div>
+
+<button
+type="submit"
+class="btn btn-primary btn-full"
+id="btnSimpan"
+>
+💾 SIMPAN KOLEKSI
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- =====================================================
+     MODAL DETAIL
+===================================================== -->
+
+<div class="modal" id="modalDetail">
+
+<div class="modal-content">
+
+<div class="modal-header">
+
+<h2>
+Detail Koleksi
+</h2>
+
+<button
+class="close"
+id="btnCloseDetail"
+type="button"
+>
+×
+</button>
+
+</div>
+
+<div id="detailContent"></div>
+
+</div>
+
+</div>
+
+<div class="toast" id="toast"></div>
+
+<!-- ================= BOTTOM NAV ================= -->
+
+<nav class="bottom-nav">
+
+<div class="bottom-inner">
+
+<button
+class="nav-item active"
+type="button"
+onclick="keBeranda()"
+>
+
+<span>🏠</span>
+Beranda
+
+</button>
+
+<button
+class="nav-item"
+type="button"
+onclick="tampilkanSemua()"
+>
+
+<span>📼</span>
+Koleksi
+
+</button>
+
+<button
+class="nav-item"
+type="button"
+onclick="bukaTambah()"
+>
+
+<span>＋</span>
+Tambah
+
+</button>
+
+<button
+class="nav-item"
+type="button"
+onclick="resetFilter()"
+>
+
+<span>🔄</span>
+Reset
+
+</button>
+
+</div>
+
+</nav>
+
+<script>
+
+/* =====================================================
+   DATABASE LOCAL STORAGE
+===================================================== */
+
+let koleksi = [];
+
+try{
+
+    const dataTersimpan =
+        localStorage.getItem("koleksiKaset");
+
+    if(dataTersimpan){
+
+        const hasil =
+            JSON.parse(dataTersimpan);
+
+        if(Array.isArray(hasil)){
+            koleksi = hasil;
+        }
+
+    }
+
+}catch(error){
+
+    console.error(error);
+    koleksi = [];
+
+}
+
+/* =====================================================
+   VARIABEL
+===================================================== */
+
+let modeEdit = false;
+let idEdit = null;
+let fotoSaatIni = "";
+let modeSemua = false;
+
+/* =====================================================
+   FORMAT RUPIAH
+===================================================== */
+
+function formatRupiah(angka){
+
+    return new Intl.NumberFormat(
+        "id-ID",
+        {
+            style:"currency",
+            currency:"IDR",
+            maximumFractionDigits:0
+        }
+    ).format(
+        Number(angka) || 0
+    );
+
+}
+
+/* =====================================================
+   TOAST
+===================================================== */
+
+function tampilToast(pesan){
+
+    const toast =
+        document.getElementById("toast");
+
+    toast.textContent = pesan;
+
+    toast.classList.add("show");
+
+    clearTimeout(window.toastTimer);
+
+    window.toastTimer =
+        setTimeout(function(){
+
+            toast.classList.remove("show");
+
+        },2500);
+
+}
+
+/* =====================================================
+   SIMPAN DATABASE
+===================================================== */
+
+function simpanDatabase(){
+
+    try{
+
+        const data =
+            JSON.stringify(koleksi);
+
+        localStorage.setItem(
+            "koleksiKaset",
+            data
+        );
+
+        const tes =
+            localStorage.getItem("koleksiKaset");
+
+        if(tes !== data){
+
+            throw new Error(
+                "Data tidak tersimpan dengan benar."
+            );
+
+        }
+
+        return true;
+
+    }catch(error){
+
+        console.error(error);
+
+        alert(
+            "❌ DATA GAGAL DISIMPAN\n\n"+
+            "Kemungkinan penyimpanan browser sudah penuh.\n\n"+
+            "Jika menggunakan banyak foto, hapus beberapa koleksi lama atau gunakan foto yang lebih kecil."
+        );
+
+        return false;
+
+    }
+
+}
+
+/* =====================================================
+   DASHBOARD
+===================================================== */
+
+function updateDashboard(){
+
+    document.getElementById(
+        "totalKoleksi"
+    ).textContent =
+        koleksi.length + " Kaset";
+
+    let totalHarga = 0;
+
+    koleksi.forEach(function(kaset){
+
+        totalHarga +=
+            Number(kaset.hargaBeli) || 0;
+
+    });
+
+    document.getElementById(
+        "totalHarga"
+    ).textContent =
+        formatRupiah(totalHarga);
+
+    const tahunSekarang =
+        new Date().getFullYear();
+
+    let jumlahTahun = 0;
+
+    koleksi.forEach(function(kaset){
+
+        if(
+            Number(kaset.tahunDapat) ===
+            tahunSekarang
+        ){
+
+            jumlahTahun++;
+
+        }
+
+    });
+
+    document.getElementById(
+        "koleksiTahun"
+    ).textContent =
+        jumlahTahun;
+
+}
+
+/* =====================================================
+   FILTER
+===================================================== */
+
+function buatFilter(){
+
+    const penyanyiSet = new Set();
+    const kategoriSet = new Set();
+    const genreSet = new Set();
+    const tahunSet = new Set();
+    const labelSet = new Set();
+    const rakSet = new Set();
+    const kondisiKasetSet = new Set();
+    const kondisiCoverSet = new Set();
+
+    koleksi.forEach(function(kaset){
+
+        if(kaset.penyanyi)
+            penyanyiSet.add(
+                String(kaset.penyanyi).trim()
+            );
+
+        if(kaset.kategori)
+            kategoriSet.add(
+                String(kaset.kategori).trim()
+            );
+
+        if(kaset.genre)
+            genreSet.add(
+                String(kaset.genre).trim()
+            );
+
+        if(kaset.tahunRilis)
+            tahunSet.add(
+                String(kaset.tahunRilis)
+            );
+
+        if(kaset.label)
+            labelSet.add(
+                String(kaset.label).trim()
+            );
+
+        if(kaset.lokasi)
+            rakSet.add(
+                String(kaset.lokasi).trim()
+            );
+
+        if(kaset.kondisiKaset)
+            kondisiKasetSet.add(
+                String(kaset.kondisiKaset).trim()
+            );
+
+        if(kaset.kondisiCover)
+            kondisiCoverSet.add(
+                String(kaset.kondisiCover).trim()
+            );
+
+    });
+
+    isiSelect(
+        "filterPenyanyi",
+        penyanyiSet,
+        "Semua Penyanyi / Grup"
+    );
+
+    /* ================= KATEGORI MUSIK ================= */
+
+    isiSelect(
+        "filterKategori",
+        kategoriSet,
+        "Semua Kategori Musik"
+    );
+
+    isiSelect(
+        "filterGenre",
+        genreSet,
+        "Semua Genre"
+    );
+
+    isiSelect(
+        "filterTahun",
+        tahunSet,
+        "Semua Tahun",
+        true
+    );
+
+    isiSelect(
+        "filterLabel",
+        labelSet,
+        "Semua Label"
+    );
+
+    isiSelect(
+        "filterRak",
+        rakSet,
+        "Semua Rak",
+        true
+    );
+
+    isiSelect(
+        "filterKondisiKaset",
+        kondisiKasetSet,
+        "Semua Kondisi Kaset"
+    );
+
+    isiSelect(
+        "filterKondisiCover",
+        kondisiCoverSet,
+        "Semua Kondisi Cover"
+    );
+
+}
+
+/* =====================================================
+   ISI SELECT
+===================================================== */
+
+function isiSelect(
+    id,
+    setData,
+    teksAwal,
+    angka=false
+){
+
+    const select =
+        document.getElementById(id);
+
+    const nilaiLama =
+        select.value;
+
+    select.innerHTML = "";
+
+    const awal =
+        document.createElement("option");
+
+    awal.value = "";
+
+    awal.textContent =
+        teksAwal;
+
+    select.appendChild(awal);
+
+    let data =
+        Array.from(setData);
+
+    if(angka){
+
+        data.sort(function(a,b){
+
+            return Number(b)-Number(a);
+
+        });
+
+    }else{
+
+        data.sort(function(a,b){
+
+            return a.localeCompare(
+                b,
+                "id",
+                {
+                    sensitivity:"base"
+                }
+            );
+
+        });
+
+    }
+
+    data.forEach(function(item){
+
+        const option =
+            document.createElement("option");
+
+        option.value = item;
+        option.textContent = item;
+
+        select.appendChild(option);
+
+    });
+
+    if(data.includes(nilaiLama)){
+
+        select.value =
+            nilaiLama;
+
+    }
+
+}
+
+/* =====================================================
+   HASIL FILTER
+===================================================== */
+
+function dapatkanHasilFilter(){
+
+    const kata =
+        document.getElementById(
+            "searchInput"
+        ).value
+        .toLowerCase()
+        .trim();
+
+    const filterPenyanyi =
+        document.getElementById(
+            "filterPenyanyi"
+        ).value;
+
+    const filterKategori =
+        document.getElementById(
+            "filterKategori"
+        ).value;
+
+    const filterGenre =
+        document.getElementById(
+            "filterGenre"
+        ).value;
+
+    const filterTahun =
+        document.getElementById(
+            "filterTahun"
+        ).value;
+
+    const filterLabel =
+        document.getElementById(
+            "filterLabel"
+        ).value;
+
+    const filterRak =
+        document.getElementById(
+            "filterRak"
+        ).value;
+
+    const filterKondisiKaset =
+        document.getElementById(
+            "filterKondisiKaset"
+        ).value;
+
+    const filterKondisiCover =
+        document.getElementById(
+            "filterKondisiCover"
+        ).value;
+
+    return koleksi.filter(function(kaset){
+
+        /* ================= PENCARIAN ================= */
+
+        if(kata){
+
+            const teks = [
+
+                kaset.judulAlbum,
+                kaset.penyanyi,
+
+                /* KATEGORI MUSIK */
+                kaset.kategori,
+
+                kaset.tahunRilis,
+                kaset.genre,
+                kaset.label,
+                kaset.nomorKatalog,
+                kaset.kode,
+                kaset.sumberDapat,
+                kaset.lokasi,
+                kaset.catatan,
+                kaset.tahunDapat,
+                kaset.kondisiKaset,
+                kaset.kondisiCover
+
+            ]
+            .join(" ")
+            .toLowerCase();
+
+            if(!teks.includes(kata)){
+
+                return false;
+
+            }
+
+        }
+
+        /* ================= PENYANYI ================= */
+
+        if(
+            filterPenyanyi &&
+            String(kaset.penyanyi || "").trim() !==
+            filterPenyanyi
+        ){
+
+            return false;
+
+        }
+
+        /* ================= KATEGORI MUSIK ================= */
+
+        if(
+            filterKategori &&
+            String(kaset.kategori || "").trim() !==
+            filterKategori
+        ){
+
+            return false;
+
+        }
+
+        /* ================= GENRE ================= */
+
+        if(
+            filterGenre &&
+            String(kaset.genre || "").trim() !==
+            filterGenre
+        ){
+
+            return false;
+
+        }
+
+        /* ================= TAHUN ================= */
+
+        if(
+            filterTahun &&
+            String(kaset.tahunRilis || "") !==
+            String(filterTahun)
+        ){
+
+            return false;
+
+        }
+
+        /* ================= LABEL ================= */
+
+        if(
+            filterLabel &&
+            String(kaset.label || "").trim() !==
+            filterLabel
+        ){
+
+            return false;
+
+        }
+
+        /* ================= RAK ================= */
+
+        if(
+            filterRak &&
+            String(kaset.lokasi || "").trim() !==
+            filterRak
+        ){
+
+            return false;
+
+        }
+
+        /* ================= KONDISI KASET ================= */
+
+        if(
+            filterKondisiKaset &&
+            String(kaset.kondisiKaset || "").trim() !==
+            filterKondisiKaset
+        ){
+
+            return false;
+
+        }
+
+        /* ================= KONDISI COVER ================= */
+
+        if(
+            filterKondisiCover &&
+            String(kaset.kondisiCover || "").trim() !==
+            filterKondisiCover
+        ){
+
+            return false;
+
+        }
+
+        return true;
+
+    });
+
+}
+
+/* =====================================================
+   TAMPILKAN KOLEKSI
+===================================================== */
+
+function tampilkanKoleksi(data){
+
+    if(!data){
+
+        data =
+            dapatkanHasilFilter();
+
+    }
+
+    const list =
+        document.getElementById(
+            "collectionList"
+        );
+
+    document.getElementById(
+        "hasilFilter"
+    ).textContent =
+        "Menampilkan " +
+        data.length +
+        " koleksi";
+
+    if(data.length === 0){
+
+        list.innerHTML = `
+
+        <div
+        class="empty"
+        style="grid-column:1/-1"
+        >
+
+        <div class="empty-icon">
+        📼
+        </div>
+
+        <h3>
+        Tidak ada koleksi
+        </h3>
+
+        <p>
+        Data yang sesuai pencarian/filter tidak ditemukan.
+        </p>
+
+        </div>
+
+        `;
+
+        return;
+
+    }
+
+    list.innerHTML = "";
+
+    data.forEach(function(kaset){
+
+        const card =
+            document.createElement("div");
+
+        card.className =
+            "cassette-card";
+
+        card.onclick =
+            function(){
+
+                bukaDetail(kaset.id);
+
+            };
+
+        let foto = "📼";
+
+        if(kaset.foto){
+
+            foto = `
+
+            <img
+            src="${kaset.foto}"
+            alt="Foto kaset"
+            >
+
+            `;
+
+        }
+
+        card.innerHTML = `
+
+        <div class="cassette-photo">
+
+        ${foto}
+
+        </div>
+
+        <div class="cassette-info">
+
+        <div class="cassette-title">
+
+        ${escapeHTML(kaset.judulAlbum)}
+
+        </div>
+
+        <div class="cassette-artist">
+
+        ${escapeHTML(kaset.penyanyi)}
+
+        </div>
+
+        <div class="cassette-kondisi">
+
+        ${
+            kaset.kategori
+            ?
+            `<span class="badge">
+            🎵 ${escapeHTML(kaset.kategori)}
+            </span>`
+            :
+            ""
+        }
+
+        ${
+            kaset.genre
+            ?
+            `<span class="badge">
+            🎶 ${escapeHTML(kaset.genre)}
+            </span>`
+            :
+            ""
+        }
+
+        </div>
+
+        <div class="cassette-meta">
+
+        <span>
+        ${escapeHTML(kaset.tahunRilis || "-")}
+        </span>
+
+        <span>
+        ${formatRupiah(kaset.hargaBeli)}
+        </span>
+
+        </div>
+
+        ${
+            kaset.lokasi
+            ?
+            `<div class="cassette-rak">
+            📍 ${escapeHTML(kaset.lokasi)}
+            </div>`
+            :
+            ""
+        }
+
+        <div class="cassette-kondisi">
+
+        ${
+            kaset.kondisiKaset
+            ?
+            `<span class="badge">
+            Kaset: ${escapeHTML(kaset.kondisiKaset)}
+            </span>`
+            :
+            ""
+        }
+
+        ${
+            kaset.kondisiCover
+            ?
+            `<span class="badge">
+            Cover: ${escapeHTML(kaset.kondisiCover)}
+            </span>`
+            :
+            ""
+        }
+
+        </div>
+
+        </div>
+
+        `;
+
+        list.appendChild(card);
+
+    });
+
+}
+
+/* =====================================================
+   JALANKAN FILTER
+===================================================== */
+
+function jalankanFilter(){
+
+    modeSemua = true;
+
+    document.getElementById(
+        "judulKoleksi"
+    ).textContent =
+        "Hasil Koleksi";
+
+    const hasil =
+        dapatkanHasilFilter();
+
+    tampilkanKoleksi(hasil);
+
+}
+
+/* =====================================================
+   EVENT FILTER
+===================================================== */
+
+document.getElementById(
+    "searchInput"
+).addEventListener(
+    "input",
+    jalankanFilter
+);
+
+[
+    "filterPenyanyi",
+    "filterKategori",
+    "filterGenre",
+    "filterTahun",
+    "filterLabel",
+    "filterRak",
+    "filterKondisiKaset",
+    "filterKondisiCover"
+].forEach(function(id){
+
+    document.getElementById(id)
+        .addEventListener(
+            "change",
+            jalankanFilter
+        );
+
+});
+
+/* =====================================================
+   RESET FILTER
+===================================================== */
+
+function resetFilter(){
+
+    document.getElementById(
+        "searchInput"
+    ).value = "";
+
+    [
+        "filterPenyanyi",
+        "filterKategori",
+        "filterGenre",
+        "filterTahun",
+        "filterLabel",
+        "filterRak",
+        "filterKondisiKaset",
+        "filterKondisiCover"
+    ].forEach(function(id){
+
+        document.getElementById(id).value = "";
+
+    });
+
+    modeSemua = false;
+
+    document.getElementById(
+        "judulKoleksi"
+    ).textContent =
+        "Koleksi Terbaru";
+
+    tampilkanKoleksi(
+        koleksi.slice(0,5)
+    );
+
+}
+
+document.getElementById(
+    "btnResetFilter"
+).addEventListener(
+    "click",
+    resetFilter
+);
+
+/* =====================================================
+   TAMPILKAN SEMUA
+===================================================== */
+
+function tampilkanSemua(){
+
+    modeSemua = true;
+
+    document.getElementById(
+        "judulKoleksi"
+    ).textContent =
+        "Semua Koleksi";
+
+    const hasil =
+        dapatkanHasilFilter();
+
+    tampilkanKoleksi(hasil);
+
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+
+}
+
+document.getElementById(
+    "btnSemuaKoleksi"
+).addEventListener(
+    "click",
+    tampilkanSemua
+);
+
+/* =====================================================
+   BERANDA
+===================================================== */
+
+function keBeranda(){
+
+    modeSemua = false;
+
+    document.getElementById(
+        "judulKoleksi"
+    ).textContent =
+        "Koleksi Terbaru";
+
+    tampilkanKoleksi(
+        koleksi.slice(0,5)
+    );
+
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+
+}
+
+/* =====================================================
+   BUKA TAMBAH
+===================================================== */
+
+function bukaTambah(){
+
+    modeEdit = false;
+
+    idEdit = null;
+
+    fotoSaatIni = "";
+
+    document.getElementById(
+        "judulModal"
+    ).textContent =
+        "Tambah Koleksi Kaset";
+
+    document.getElementById(
+        "btnSimpan"
+    ).textContent =
+        "💾 SIMPAN KOLEKSI";
+
+    document.getElementById(
+        "formKaset"
+    ).reset();
+
+    document.getElementById(
+        "tahunDapat"
+    ).value =
+        new Date().getFullYear();
+
+    document.getElementById(
+        "previewFoto"
+    ).innerHTML =
+        "<span>📷 Belum ada foto</span>";
+
+    document.getElementById(
+        "fotoKamera"
+    ).value = "";
+
+    document.getElementById(
+        "fotoGaleri"
+    ).value = "";
+
+    document.getElementById(
+        "modalTambah"
+    ).classList.add("show");
+
+}
+
+/* =====================================================
+   EDIT
+===================================================== */
+
+function editKaset(id){
+
+    const kaset =
+        koleksi.find(function(item){
+
+            return String(item.id) ===
+                   String(id);
+
+        });
+
+    if(!kaset){
+
+        alert(
+            "Data kaset tidak ditemukan."
+        );
+
+        return;
+
+    }
+
+    modeEdit = true;
+
+    idEdit = kaset.id;
+
+    fotoSaatIni =
+        kaset.foto || "";
+
+    document.getElementById(
+        "judulModal"
+    ).textContent =
+        "Edit Koleksi Kaset";
+
+    document.getElementById(
+        "btnSimpan"
+    ).textContent =
+        "💾 SIMPAN PERUBAHAN";
+
+    setValue(
+        "judulAlbum",
+        kaset.judulAlbum
+    );
+
+    setValue(
+        "penyanyi",
+        kaset.penyanyi
+    );
+
+    setValue(
+        "kategori",
+        kaset.kategori || ""
+    );
+
+    setValue(
+        "tahunRilis",
+        kaset.tahunRilis
+    );
+
+    setValue(
+        "genre",
+        kaset.genre
+    );
+
+    setValue(
+        "label",
+        kaset.label
+    );
+
+    setValue(
+        "nomorKatalog",
+        kaset.nomorKatalog
+    );
+
+    setValue(
+        "tahunDapat",
+        kaset.tahunDapat
+    );
+
+    setValue(
+        "hargaBeli",
+        kaset.hargaBeli
+    );
+
+    setValue(
+        "sumberDapat",
+        kaset.sumberDapat
+    );
+
+    setValue(
+        "kondisiKaset",
+        kaset.kondisiKaset || "Baik"
+    );
+
+    setValue(
+        "kondisiCover",
+        kaset.kondisiCover || "Baik"
+    );
+
+    setValue(
+        "lokasi",
+        kaset.lokasi
+    );
+
+    setValue(
+        "catatan",
+        kaset.catatan
+    );
+
+    if(fotoSaatIni){
+
+        document.getElementById(
+            "previewFoto"
+        ).innerHTML = `
+
+        <img
+        src="${fotoSaatIni}"
+        alt="Foto kaset"
+        >
+
+        `;
+
+    }else{
+
+        document.getElementById(
+            "previewFoto"
+        ).innerHTML =
+            "<span>📷 Belum ada foto</span>";
+
+    }
+
+    tutupModal(
+        "modalDetail"
+    );
+
+    document.getElementById(
+        "modalTambah"
+    ).classList.add("show");
+
+}
+
+/* =====================================================
+   SET VALUE
+===================================================== */
+
+function setValue(id,value){
+
+    const element =
+        document.getElementById(id);
+
+    if(element){
+
+        element.value =
+            value ?? "";
+
+    }
+
+}
+
+/* =====================================================
+   TUTUP MODAL
+===================================================== */
+
+function tutupModal(id){
+
+    const modal =
+        document.getElementById(id);
+
+    if(modal){
+
+        modal.classList.remove(
+            "show"
+        );
+
+    }
+
+}
+
+document.getElementById(
+    "btnTambah"
+).addEventListener(
+    "click",
+    bukaTambah
+);
+
+document.getElementById(
+    "btnCloseTambah"
+).addEventListener(
+    "click",
+    function(){
+
+        tutupModal(
+            "modalTambah"
+        );
+
+    }
+);
+
+document.getElementById(
+    "btnCloseDetail"
+).addEventListener(
+    "click",
+    function(){
+
+        tutupModal(
+            "modalDetail"
+        );
+
+    }
+);
+
+/* =====================================================
+   KOMPRES FOTO
+===================================================== */
+
+function kompresFoto(file){
+
+    return new Promise(function(resolve,reject){
+
+        if(
+            !file ||
+            !file.type.startsWith("image/")
+        ){
+
+            reject(
+                new Error(
+                    "File bukan gambar."
+                )
+            );
+
+            return;
+
+        }
+
+        const reader =
+            new FileReader();
+
+        reader.onload =
+            function(event){
+
+                const img =
+                    new Image();
+
+                img.onload =
+                    function(){
+
+                        let width =
+                            img.width;
+
+                        let height =
+                            img.height;
+
+                        const maxSize =
+                            900;
+
+                        if(width > maxSize){
+
+                            height =
+                                Math.round(
+                                    height *
+                                    maxSize /
+                                    width
+                                );
+
+                            width =
+                                maxSize;
+
+                        }
+
+                        if(height > maxSize){
+
+                            width =
+                                Math.round(
+                                    width *
+                                    maxSize /
+                                    height
+                                );
+
+                            height =
+                                maxSize;
+
+                        }
+
+                        const canvas =
+                            document.createElement(
+                                "canvas"
+                            );
+
+                        canvas.width =
+                            width;
+
+                        canvas.height =
+                            height;
+
+                        const ctx =
+                            canvas.getContext(
+                                "2d"
+                            );
+
+                        ctx.drawImage(
+                            img,
+                            0,
+                            0,
+                            width,
+                            height
+                        );
+
+                        const hasil =
+                            canvas.toDataURL(
+                                "image/jpeg",
+                                0.60
+                            );
+
+                        resolve(
+                            hasil
+                        );
+
+                    };
+
+                img.onerror =
+                    function(){
+
+                        reject(
+                            new Error(
+                                "Foto tidak dapat dibaca."
+                            )
+                        );
+
+                    };
+
+                img.src =
+                    event.target.result;
+
+            };
+
+        reader.onerror =
+            function(){
+
+                reject(
+                    new Error(
+                        "Gagal membaca foto."
+                    )
+                );
+
+            };
+
+        reader.readAsDataURL(file);
+
+    });
+
+}
+
+/* =====================================================
+   PILIH FOTO
+===================================================== */
+
+async function pilihFoto(event){
+
+    const file =
+        event.target.files[0];
+
+    if(!file){
+
+        return;
+
+    }
+
+    if(
+        file.size >
+        10 * 1024 * 1024
+    ){
+
+        alert(
+            "Ukuran foto asli terlalu besar.\n"+
+            "Maksimal 10 MB."
+        );
+
+        event.target.value = "";
+
+        return;
+
+    }
+
+    document.getElementById(
+        "previewFoto"
+    ).innerHTML =
+        "<span>⏳ Memproses foto...</span>";
+
+    try{
+
+        const hasil =
+            await kompresFoto(file);
+
+        fotoSaatIni =
+            hasil;
+
+        document.getElementById(
+            "previewFoto"
+        ).innerHTML = `
+
+        <img
+        src="${fotoSaatIni}"
+        alt="Preview foto"
+        >
+
+        `;
+
+    }catch(error){
+
+        console.error(error);
+
+        alert(
+            "Foto gagal diproses."
+        );
+
+    }
+
+}
+
+document.getElementById(
+    "fotoKamera"
+).addEventListener(
+    "change",
+    pilihFoto
+);
+
+document.getElementById(
+    "fotoGaleri"
+).addEventListener(
+    "change",
+    pilihFoto
+);
+
+/* =====================================================
+   SIMPAN FORM
+===================================================== */
+
+document.getElementById(
+    "formKaset"
+).addEventListener(
+    "submit",
+    function(event){
+
+        event.preventDefault();
+
+        const judulAlbum =
+            document.getElementById(
+                "judulAlbum"
+            ).value.trim();
+
+        const penyanyi =
+            document.getElementById(
+                "penyanyi"
+            ).value.trim();
+
+        if(!judulAlbum){
+
+            alert(
+                "⚠️ Judul album wajib diisi."
+            );
+
+            document.getElementById(
+                "judulAlbum"
+            ).focus();
+
+            return;
+
+        }
+
+        if(!penyanyi){
+
+            alert(
+                "⚠️ Penyanyi / Grup wajib diisi."
+            );
+
+            document.getElementById(
+                "penyanyi"
+            ).focus();
+
+            return;
+
+        }
+
+        const dataForm = {
+
+            judulAlbum:
+                judulAlbum,
+
+            penyanyi:
+                penyanyi,
+
+            /* ================= KATEGORI MUSIK ================= */
+
+            kategori:
+                document.getElementById(
+                    "kategori"
+                ).value,
+
+            tahunRilis:
+                document.getElementById(
+                    "tahunRilis"
+                ).value.trim(),
+
+            genre:
+                document.getElementById(
+                    "genre"
+                ).value,
+
+            label:
+                document.getElementById(
+                    "label"
+                ).value.trim(),
+
+            nomorKatalog:
+                document.getElementById(
+                    "nomorKatalog"
+                ).value.trim(),
+
+            tahunDapat:
+                document.getElementById(
+                    "tahunDapat"
+                ).value.trim(),
+
+            hargaBeli:
+                Number(
+                    document.getElementById(
+                        "hargaBeli"
+                    ).value
+                ) || 0,
+
+            sumberDapat:
+                document.getElementById(
+                    "sumberDapat"
+                ).value,
+
+            kondisiKaset:
+                document.getElementById(
+                    "kondisiKaset"
+                ).value,
+
+            kondisiCover:
+                document.getElementById(
+                    "kondisiCover"
+                ).value,
+
+            lokasi:
+                document.getElementById(
+                    "lokasi"
+                ).value,
+
+            catatan:
+                document.getElementById(
+                    "catatan"
+                ).value.trim(),
+
+            foto:
+                fotoSaatIni || ""
+
+        };
+
+        /* ================= EDIT ================= */
+
+        if(modeEdit){
+
+            const index =
+                koleksi.findIndex(
+                    function(item){
+
+                        return String(item.id) ===
+                               String(idEdit);
+
+                    }
+                );
+
+            if(index === -1){
+
+                alert(
+                    "❌ Data tidak ditemukan."
+                );
+
+                return;
+
+            }
+
+            const dataLama =
+                {...koleksi[index]};
+
+            koleksi[index] = {
+
+                ...dataLama,
+
+                ...dataForm
+
+            };
+
+            if(!simpanDatabase()){
+
+                koleksi[index] =
+                    dataLama;
+
+                return;
+
+            }
+
+            updateDashboard();
+
+            buatFilter();
+
+            if(modeSemua){
+
+                tampilkanKoleksi(
+                    dapatkanHasilFilter()
+                );
+
+            }else{
+
+                tampilkanKoleksi(
+                    koleksi.slice(0,5)
+                );
+
+            }
+
+            tutupModal(
+                "modalTambah"
+            );
+
+            tampilToast(
+                "✅ Data berhasil diperbarui."
+            );
+
+            return;
+
+        }
+
+        /* ================= DATA BARU ================= */
+
+        const kaset = {
+
+            id:
+                Date.now(),
+
+            kode:
+                buatKode(),
+
+            ...dataForm,
+
+            tanggalInput:
+                new Date().toISOString()
+
+        };
+
+        koleksi.unshift(
+            kaset
+        );
+
+        if(!simpanDatabase()){
+
+            koleksi.shift();
+
+            return;
+
+        }
+
+        updateDashboard();
+
+        buatFilter();
+
+        modeSemua = false;
+
+        document.getElementById(
+            "judulKoleksi"
+        ).textContent =
+            "Koleksi Terbaru";
+
+        tampilkanKoleksi(
+            koleksi.slice(0,5)
+        );
+
+        document.getElementById(
+            "formKaset"
+        ).reset();
+
+        document.getElementById(
+            "tahunDapat"
+        ).value =
+            new Date().getFullYear();
+
+        fotoSaatIni = "";
+
+        document.getElementById(
+            "previewFoto"
+        ).innerHTML =
+            "<span>📷 Belum ada foto</span>";
+
+        document.getElementById(
+            "fotoKamera"
+        ).value = "";
+
+        document.getElementById(
+            "fotoGaleri"
+        ).value = "";
+
+        tutupModal(
+            "modalTambah"
+        );
+
+        tampilToast(
+            "✅ Koleksi berhasil disimpan!"
+        );
+
+    }
+);
+
+/* =====================================================
+   BUAT KODE
+===================================================== */
+
+function buatKode(){
+
+    let nomor = 1;
+
+    let kode;
+
+    do{
+
+        kode =
+            "KST-" +
+            String(nomor)
+                .padStart(5,"0");
+
+        nomor++;
+
+    }while(
+
+        koleksi.some(
+            function(item){
+
+                return item.kode === kode;
+
+            }
+        )
+
+    );
+
+    return kode;
+
+}
+
+/* =====================================================
+   DETAIL
+===================================================== */
+
+function bukaDetail(id){
+
+    const kaset =
+        koleksi.find(
+            function(item){
+
+                return String(item.id) ===
+                       String(id);
+
+            }
+        );
+
+    if(!kaset){
+
+        alert(
+            "Data kaset tidak ditemukan."
+        );
+
+        return;
+
+    }
+
+    let fotoHTML = "📼";
+
+    if(kaset.foto){
+
+        fotoHTML = `
+
+        <img
+        src="${kaset.foto}"
+        alt="Foto kaset"
+        >
+
+        `;
+
+    }
+
+    document.getElementById(
+        "detailContent"
+    ).innerHTML = `
+
+    <div class="detail-photo">
+
+    ${fotoHTML}
+
+    </div>
+
+    <div class="detail-body">
+
+    <div class="detail-title">
+
+    ${escapeHTML(kaset.judulAlbum)}
+
+    </div>
+
+    <div class="detail-artist">
+
+    ${escapeHTML(kaset.penyanyi)}
+
+    </div>
+
+    <table class="detail-table">
+
+    <tr>
+    <td>Kode Koleksi</td>
+    <td>
+    ${escapeHTML(kaset.kode || "-")}
+    </td>
+    </tr>
+
+    <tr>
+    <td>Kategori Musik</td>
+    <td>
+    <strong>
+    ${escapeHTML(kaset.kategori || "-")}
+    </strong>
+    </td>
+    </tr>
+
+    <tr>
+    <td>Tahun Rilis</td>
+    <td>
+    ${escapeHTML(kaset.tahunRilis || "-")}
+    </td>
+    </tr>
+
+    <tr>
+    <td>Genre</td>
+    <td>
+    ${escapeHTML(kaset.genre || "-")}
+    </td>
+    </tr>
+
+    <tr>
+    <td>Label</td>
+    <td>
+    ${escapeHTML(kaset.label || "-")}
+    </td>
+    </tr>
+
+    <tr>
+    <td>Nomor Katalog</td>
+    <td>
+    ${escapeHTML(kaset.nomorKatalog || "-")}
+    </td>
+    </tr>
+
+    <tr>
+    <td>Tahun Saya Dapat</td>
+    <td>
+    ${escapeHTML(kaset.tahunDapat || "-")}
+    </td>
+    </tr>
+
+    <tr>
+    <td>Harga Beli</td>
+    <td>
+    ${formatRupiah(kaset.hargaBeli)}
+    </td>
+    </tr>
+
+    <tr>
+    <td>Dapat Dari</td>
+    <td>
+    ${escapeHTML(kaset.sumberDapat || "-")}
+    </td>
+    </tr>
+
+    <tr>
+    <td>Kondisi Kaset</td>
+    <td>
+    <strong>
+    ${escapeHTML(kaset.kondisiKaset || "-")}
+    </strong>
+    </td>
+    </tr>
+
+    <tr>
+    <td>Kondisi Cover</td>
+    <td>
+    <strong>
+    ${escapeHTML(kaset.kondisiCover || "-")}
+    </strong>
+    </td>
+    </tr>
+
+    <tr>
+    <td>Lokasi Kaset</td>
+    <td>
+    <strong>
+    ${escapeHTML(kaset.lokasi || "-")}
+    </strong>
+    </td>
+    </tr>
+
+    <tr>
+    <td>Catatan</td>
+    <td>
+    ${escapeHTML(kaset.catatan || "-")}
+    </td>
+    </tr>
+
+    </table>
+
+    <div class="detail-actions">
+
+    <button
+    class="btn btn-primary"
+    type="button"
+    onclick="editKaset(${kaset.id})"
+    >
+    ✏️ EDIT DATA
+    </button>
+
+    <button
+    class="btn btn-secondary"
+    type="button"
+    onclick="tutupModal('modalDetail')"
+    >
+    TUTUP
+    </button>
+
+    <button
+    class="btn btn-danger"
+    type="button"
+    onclick="hapusKaset(${kaset.id})"
+    >
+    🗑️ HAPUS KOLEKSI
+    </button>
+
+    </div>
+
+    </div>
+
+    `;
+
+    document.getElementById(
+        "modalDetail"
+    ).classList.add("show");
+
+}
+
+/* =====================================================
+   HAPUS
+===================================================== */
+
+function hapusKaset(id){
+
+    const kaset =
+        koleksi.find(
+            function(item){
+
+                return String(item.id) ===
+                       String(id);
+
+            }
+        );
+
+    if(!kaset){
+
+        return;
+
+    }
+
+    const yakin =
+        confirm(
+
+            "Yakin ingin menghapus:\n\n" +
+
+            kaset.judulAlbum +
+
+            "\n" +
+
+            kaset.penyanyi +
+
+            "\n\n" +
+
+            "Data yang dihapus tidak dapat dikembalikan."
+
+        );
+
+    if(!yakin){
+
+        return;
+
+    }
+
+    const dataLama =
+        [...koleksi];
+
+    koleksi =
+        koleksi.filter(
+            function(item){
+
+                return String(item.id) !==
+                       String(id);
+
+            }
+        );
+
+    if(!simpanDatabase()){
+
+        koleksi =
+            dataLama;
+
+        return;
+
+    }
+
+    updateDashboard();
+
+    buatFilter();
+
+    if(modeSemua){
+
+        tampilkanKoleksi(
+            dapatkanHasilFilter()
+        );
+
+    }else{
+
+        tampilkanKoleksi(
+            koleksi.slice(0,5)
+        );
+
+    }
+
+    tutupModal(
+        "modalDetail"
+    );
+
+    tampilToast(
+        "🗑️ Koleksi berhasil dihapus."
+    );
+
+}
+
+/* =====================================================
+   ESCAPE HTML
+===================================================== */
+
+function escapeHTML(text){
+
+    return String(text || "")
+        .replace(/&/g,"&amp;")
+        .replace(/</g,"&lt;")
+        .replace(/>/g,"&gt;")
+        .replace(/"/g,"&quot;")
+        .replace(/'/g,"&#039;");
+
+}
+
+/* =====================================================
+   KLIK LUAR MODAL
+===================================================== */
+
+window.addEventListener(
+    "click",
+    function(event){
+
+        if(
+            event.target.classList.contains(
+                "modal"
+            )
+        ){
+
+            event.target.classList.remove(
+                "show"
+            );
+
+        }
+
+    }
+);
+
+/* =====================================================
+   ESC UNTUK TUTUP MODAL
+===================================================== */
+
+document.addEventListener(
+    "keydown",
+    function(event){
+
+        if(event.key === "Escape"){
+
+            tutupModal(
+                "modalTambah"
+            );
+
+            tutupModal(
+                "modalDetail"
+            );
+
+        }
+
+    }
+);
+
+/* =====================================================
+   JALANKAN APLIKASI
+===================================================== */
+
+updateDashboard();
+
+buatFilter();
+
+tampilkanKoleksi(
+    koleksi.slice(0,5)
+);
+
+</script>
+
+</body>
+</html>
+```
